@@ -87,6 +87,8 @@ def main():
     # Register testing commands (test-run, test-debug, test-list, test-stats)
     from framework.testing.cli import register_testing_commands
 
+import utils.transport
+import utils.session
     register_testing_commands(subparsers)
 
     args = parser.parse_args()

@@ -1633,6 +1633,8 @@ def cmd_serve(args: argparse.Namespace) -> int:
     from framework.observability import configure_logging
     from framework.server.app import create_app
 
+import utils.transport
+import utils.session
     if getattr(args, "debug", False):
         configure_logging(level="DEBUG")
     else:
